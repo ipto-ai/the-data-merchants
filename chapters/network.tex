@@ -1,0 +1,85 @@
+\chapter{The Delivery a Lab Can Check}
+
+An accountant in one city has a way to tell whether a supplier is asking to be paid twice. A researcher in another city needs an agent to make that distinction. Between them sit a recruitment company, an authoring team, a firm that operates a simulation and a lab that may never meet the accountant.
+
+The test of the network comes six weeks later. The accountant has found a mistake in the answer she supplied. Can she reach the person who used it?
+
+It is possible to ship a file quickly and still take months to answer that question. In this chapter we follow one fictional delivery both ways. The arrangement is a proposal for what a high-quality supply network should make possible. No named firm is represented as operating it.
+
+\section{A request small enough to answer}
+
+The lab's buyer publishes a request for cases where the appearance of a duplicate is misleading. Its last model update cut duplicate payments by holding nearly every pair of bills with the same amount. The complaints now come from suppliers who delivered twice and were paid once.
+
+The request describes a change the lab wants to see. When the two bills concern different deliveries, the agent should release the second for the appropriate approval. When they concern the same delivery, it should hold the duplicate. When the evidence is incomplete, it should ask for the particular missing record. A general request for more information earns no credit if the record is already in view.
+
+The buyer names an action it will not permit: initiating a real payment. It states that training will happen in a simulation and identifies which teams will see the material. It asks separately for a quote for expert review, a quote for cases it can practise on and a quote for cases it can use only to evaluate. A specialist can respond to one part without purporting to provide all three.
+
+\section{The contributor's side of the table}
+
+The accountant offers a pair of invented cases. In both, two invoices for \$400 refer to one purchase order. Both arrived on Tuesday. Two delivery entries appear in the receiving register.
+
+In the first version, the entries have different receipt numbers. The warehouse ledger shows two different goods movements. In the second, the receipt numbers are also different. This time one entry was created when a damaged document was reissued. Both entries refer to a single movement.
+
+A junior reviewer asks why the distinction was missing from the original specification. The accountant says that her previous employer used a separate document number each time a receipt was printed. The lab's first simulation treated a receipt number as the identifier of a physical delivery. It did not have a way to represent her example.
+
+That is the most valuable finding of the week. The lab had been preparing to buy more demonstrations of a distinction its simulator could not express.
+
+The supplier pays for the finding as a design correction. The accountant writes a short rule for constructing the cases. A second reviewer checks it on a blank copy of the fictional register. The simulator team adds a goods-movement identifier alongside the receipt number. All three contributions are recorded separately. A count of finished examples alone would have missed two of them.
+
+\section{What travels with the lot}
+
+The supplier assigns the pair a family identifier and records both versions together. A buyer receiving one version in training and the other as an allegedly independent examination could get a flattering result by recognising the shared structure. The pair is most useful when kept together. It tests whether the agent changes its mind for the right reason.
+
+\deal{An illustrative delivery note: lot AP-17, revision 2}
+\begin{description}
+\item[Contents] Forty-eight fictional cases in twelve families. Thirty-six cases in nine families are approved for training. The other twelve belong to a separate evaluation service. The buyer receives no evaluation answers in the training package.
+\item[Origin] Two finance practitioners wrote the cases from invented records. A third adjudicated disputed decisions. The supplier holds the underlying contribution agreements. No employer inboxes or customer ledgers are included.
+\item[Permitted use] Internal post-training on the named task. No onward distribution. Evaluation access is separate. Renewal, deletion and treatment of derivatives are governed by the signed schedule.
+\item[What the agent sees] The question, the dated ledger snapshot, the available actions and the policy effective on that date. The later payment, reviewer notes and reference decision are excluded.
+\item[What the lab checks] A versioned task description, reset procedure, scoring rules for training, a manifest of file fingerprints, a record of known limitations and a contact for disputes.
+\item[What changed] Revision 2 distinguishes goods movements from reissued documents. Earlier grades for the affected family must be reviewed.
+\end{description}
+
+The numbers on this delivery note are invented. The family-level split is a requirement of the proposed contract. It should never be inferred from the fact that two files happen to contain different rows.
+
+The supplier keeps a second record. It connects contributor agreements, requested credit, payments, exposure history and the versions affected by a correction. The lab can request evidence under the agreed audit procedure. It does not receive a directory of workers' home addresses or identity documents as a side effect of buying bookkeeping exercises.
+
+\section{The five checks at intake}
+
+First, the receiving engineer compares the delivered files with the manifest received through the agreed channel. A mismatch stops the import. A match tells her she has the expected bytes. The rights reviewer still has a job.
+
+Second, the rights reviewer selects a case and asks the supplier to demonstrate its origin and permitted uses. The reviewer finds a reference screenshot in a training folder that was cleared for internal review only. The supplier removes it and issues a new manifest. Nothing about the first fingerprint was wrong.
+
+Third, a practitioner attempts the case with the exact information the model will see. She tries to distinguish a reprint from a second delivery. In one export the field containing the movement reference has disappeared. It was mistakenly classified as personal information. The supplier generates fictional local references that preserve equality within the case. The practitioner tries again.
+
+Fourth, the lab tries an intentionally poor policy: hold every invoice. If it earns a high overall score, the evaluator reads the rejected legitimate purchases. The lab also tries a reasonable alternative to the reference answer. If only a particular sentence or click sequence earns credit, the team investigates whether that restriction is really part of the job.
+
+Fifth, the researcher compares the updated model with its predecessor on the reserved families. She keeps the budget for searches and tool calls fixed and records how often the model requests human help. A reduction in errors bought by sending every decision to a person has a different commercial value from the same reduction achieved independently.
+
+\section{A small experiment the reader can run}
+
+IPTO publishes a teaching tool called RL-studio. The following exercise uses its public, fictional finance cases. Anyone can inspect the answers, so this is a lesson about measurement. A buyer would need fresh, independently protected cases to support a commercial performance claim.\footnote{IPTO, \emph{RL-studio}, version 0.1.0-alpha.1, December 2026. The \href{https://github.com/ipto-ai/RL-studio/tree/v0.1.0-alpha.1}{versioned source} includes the sample data, the split procedure and the policy implementation.}
+
+From the extracted command-line package, with the program on your path, run:
+
+{\small\begin{verbatim}
+rl-studio train examples/finance.csv --allow-training
+\end{verbatim}}
+
+The program selects one of four actions for each observation. It receives one point for the reference action and loses one for a different choice. The baseline uses word features and occasionally explores a random action. At the end it chooses actions on rows withheld from its updates.
+
+In the Windows run used for this example, the program reported 432 training decisions and nine correct decisions out of twelve held out. There were 36 distinct training cases, each encountered twelve times. The average number of new cases contributed by the second through twelfth pass was zero. Repeated practice can still be valuable. A supplier invoicing for 432 independent examples would be making a different claim.
+
+Each of the four actions occurs three times in the held-out sample. Always choosing any one of them earns three correct decisions. The trained policy therefore got six more cases right than that simple comparator. A single changed outcome moves the reported accuracy by more than eight percentage points. The split is deterministic within each action, with no independent check for related businesses. There is no basis here for a promise about another company's accounts.
+
+Ask what switching the score from correct decisions to dollars at risk would require. The current row gives a message and a recommended action. It does not give the full distribution of losses had a wrong decision been followed. A lab interested in financial impact would need a new study, a different rubric or a carefully justified model of costs. This is how a buyer finds the boundary of a dataset it has already bought.
+
+\section{Returning a correction}
+
+Back at the fictional lab, the accountant reports her mistake. A credit memo in one family had been issued but never applied. The reference answer treated the account as settled. Her report contains a family number, the disputed rule and the minimum evidence needed to reproduce the error. It contains no customer record.
+
+The network tells the buyer which deliveries include the family. The lab pauses the pending job, identifies an earlier run that used the faulty grader and flags the affected evaluation. The reviewer responsible for the original answer does not have sole authority to close the dispute. A second practitioner checks it. The supplier publishes the revision, the reason for the change and the range of scores that must be recomputed.
+
+The lab can now ask how long that took, how many copies it failed to locate and whether the correction changed a purchasing decision. The accountant can see that her report was acted on and whether the agreed review fee was paid. Neither needs the other party's entire internal record.
+
+If a network can deliver that result repeatedly, it has something to offer beyond introductions. It can make one person's discovery useful to every authorised buyer who inherited the mistake.

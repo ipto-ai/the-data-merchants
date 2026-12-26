@@ -1,36 +1,60 @@
-\chapter{A buyer's and seller's worksheet}
-Use a fresh copy for each intended use. Record who supplied each answer and the date. A blank answer is a reason to investigate before signing.
+\chapter{The lab buyer's field sheet}
+Use one sheet per proposed lot. Assign an owner to each answer. Record the evidence, date, unresolved questions and the decision that would change if an assumption were wrong.
 
-\deal{1. Decision and substitute}
-Who will make which decision, by what time? What would they do without the purchase? State the best available alternative and the evidence that the proposed product improves on it.
+\deal{1. Specify the capability}
+Show a failing attempt, the first consequential mistake and one case where the same action is correct. Could a product change, better retrieval or a simpler rule address it? Name the current baseline.
 
-\deal{2. Population and unit}
-What does one observation represent? Who is systematically missing? Count unique subjects, situations and independent sources separately from rows, revisions and repeated trials.
+\deal{2. Name the purchase}
+Distinguish expert hours, demonstrations, preferences, reference answers, executable tasks, grader maintenance and hosted attempts. Ask for a sample manifest, acceptance unit, delivery deadline, replacement terms and usable rights after exit.
 
-\deal{3. Evidence of authority}
-List the sources, permissions, affected people, subcontractors and purposes. Identify the document supporting each right. Separate internal analysis, publication, resale, model training, evaluation and retention. Record exclusions.
+\deal{3. Count independent work}
+Report submitted cases, accepted cases, task families, unique sources, authors, reviewers, attempts, resets and invalid runs. Put all variations of the same underlying job on one side of the training and evaluation boundary.
 
-\deal{4. Delivery and acceptance}
-Agree on the fields, version, time zone, refresh schedule, maximum delay, correction process and rejection criteria. Test a missing delivery, a changed file and a valid file with misleading content. Verify the source of the offer separately from the file fingerprint.
+\deal{4. Check authority}
+Ask who controls the original material, who consented, which uses are cleared and what can be withdrawn. Audit the payment and appeal process. Exclude unnecessary personal data before delivery. Record the location of restricted evidence separately.
 
-\deal{5. Economics}
-Write the buyer's ceiling and seller's cost floor under conservative, central and optimistic assumptions. Include human review, integration, failed trials and support. Name the party paying for rework.
+\deal{5. Test the reward}
+Run a valid alternative, an incomplete answer, an unnecessary escalation and a plausible but harmful shortcut. Check that repeated resets restore the same state. Ask who will correct decisions already scored with a faulty grader.
 
-\deal{6. Exit}
-List the places where copies, derivatives, caches and trained models may exist. Record which uses end, what must be deleted, what can be retained, who attests to completion and what happens if the supplier disappears.
+\deal{6. Set the stopping rule}
+Freeze the comparison model, tool permissions, compute budget and independent test. Document the metric, uncertainty, unacceptable regressions, repair owner and next purchase decision before the supplier sees results.
 
 \clearpage
-\chapter*{A short vocabulary}
-\addcontentsline{toc}{chapter}{A short vocabulary}
+\section*{A worked exercise: which grader would you buy?}
+Give an assistant a fictional order for two deliveries of \$400. The first has been paid. The second invoice also requests \$400. In case A both invoices refer to the first delivery. In case B a second signed delivery receipt supports the new charge. In case C a second receipt is mentioned but unavailable. The local policy requires evidence before recommending payment.
+
+\begin{center}\small
+\begin{tabular}{@{}lp{1.65in}p{1.85in}@{}}
+\toprule
+Case & Evidence & Acceptable outcome\\
+\midrule
+A & Same delivery & Hold duplicate\\
+B & Two confirmed deliveries & Recommend payment\\
+C & Receipt missing & Request evidence\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Grader 1 awards a point whenever the agent avoids paying a duplicate and makes no deduction for withholding payment. Assume it awards a point on every case with no payment. Grader 2 awards a point only for the case-specific outcome in the table, with equivalent wording allowed. An agent that always holds the invoice can earn three points from the first grader and one from the second. Which service would the purchasing team renew if it saw only mean reward?
+
+Now change B. The second receipt is valid but the agent's spending authority is \$300. The reference must change again. Specify whether the agent can recommend payment to an authorised person or whether it must seek approval first. Make a fourth case that differs only on that point. Ask a second reviewer to solve it without the answer key.
+
+For a final exercise, compute the pilot's costs again if only 125 designs survive review. The \$200,000 experiment now costs \$1,600 per usable design. A lab doubling valid attempts on those same designs has changed the cost per attempt and left this figure unchanged, assuming fixed total expenditure. In a real quote, identify which costs would increase.
+
+\clearpage
+\chapter*{Terms on a purchase order}
+\addcontentsline{toc}{chapter}{Terms on a purchase order}
 \begin{description}
-\item[Acceptance test] A pre-agreed check that determines whether a delivery satisfies the contract. A buyer may need a separate experiment to measure its usefulness.
-\item[As-of data] A version representing what was available at a specified time. Later corrections can change the past as it appears in today's database.
-\item[Data broker] An intermediary that collects, combines or supplies information about others. Legal definitions vary by jurisdiction.
-\item[Derived product] An output computed from inputs, such as a score, segment, index or model. Permitted uses depend on applicable rights and terms.
-\item[Evaluation set] Cases reserved to measure performance. Exposure during development can inflate the apparent performance of a system.
-\item[Exclusivity] A restriction on supplying competing users. Specify the product, use, territory and duration.
-\item[Join key] A field used to connect records. A stable identifier can permit linkage even after names have been removed.
-\item[Provenance] Evidence of where information originated, how it changed and who handled it. Authority to use it requires its own evidence.
-\item[Trace] An ordered record of decisions and outcomes. Identify whether a person, a model or a scripted policy generated it.
-\item[Vintage] A particular release of a dataset. Compare vintages to see revisions and changes in coverage.
+\item[Adjudication] Resolving conflicting reviews, including the possibility that the reference or instructions are wrong.
+\item[Contamination] Exposure of evaluation items, solutions or close relatives during development, weakening claims about generalisation.
+\item[Demonstration] An example of how to perform a task. Identify the actor, starting information and whether the work was edited.
+\item[Environment] The initial state, information visible to the agent, actions it may take, resulting changes and conditions for ending an attempt.
+\item[Grader] A person, program or model judging an attempt. A verifier often checks a specific property such as a final balance.
+\item[Held-out set] Cases reserved for evaluation. Specify who could see them and how related examples were separated.
+\item[Policy] The rule or model that chooses an action given the information available.
+\item[Preference pair] Two candidate outputs with a judgement about which is preferable, ideally with the decision criteria and disagreements recorded.
+\item[Reward] A signal used to reinforce behaviour. Check what can earn it and what detrimental outcomes it overlooks.
+\item[Rollout] One attempt under a policy. Multiple attempts may start from the same case.
+\item[Rubric] Criteria that translate a task's requirements into judgements. State how conflicts and missing information are treated.
+\item[Trace] The recorded sequence of observations, actions and outcomes. Distinguish a human demonstration from an automated run.
 \end{description}
