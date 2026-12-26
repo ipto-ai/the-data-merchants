@@ -1,0 +1,72 @@
+\chapter{A Price for Thursday Morning}
+
+The bakery chain has a prospective customer. A distributor wants to know whether to change its weekly delivery schedule. Its vans leave at dawn on Friday. The buyer has to decide by Thursday morning. A beautifully reconciled report delivered on Friday afternoon has a different buyer, or possibly none at all.
+
+What follows is a fictional negotiation. The figures are in US dollars, chosen to make the arithmetic visible. They are neither quotes from vendors nor estimates of a prevailing rate.
+
+\section{The first offer}
+
+The distributor asks for a year's worth of till records from twelve shops. It also wants a new file every Thursday, permission for its contractor to process the records, and a clause allowing it to develop ``related products.'' It suggests a price of \$500 a month. The chain's bookkeeper is delighted. She already exports a file every week.
+
+The operations manager asks to see the decision that consumes the file. It turns out that the distributor's planner needs seven figures for each shop: a count of retail units sold on each day of the week. She also needs to know when a shop was closed and when it ran out of bread before lunch. She has no immediate use for the name of the cashier, payment method, receipt number or loyalty account.
+
+That conversation shrinks the delivery. It also expands the job. Cashiers have a button for a wholesale order, but some use it only when a buyer asks for an invoice. Shops record stockouts in a shared notebook. A zero in the till extract might be a public holiday, a failed upload or a shop that opened without bread. The bookkeeper can export a file cheaply. She cannot produce the seven figures the buyer actually wants without help.
+
+\section{The cost of the first clean week}
+
+The two sides agree on a paid twelve-week trial. The seller prices the work before making a counteroffer. A store lead will reconcile exceptions, an analyst will write the transformation, and a second person will check each delivery against a sample of source records.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Item & Calculation & Cost \\
+\midrule
+Initial reconciliation & 24 hours at \$45 & \$1,080\\
+Export and validation & 16 hours at \$75 & \$1,200\\
+Contract and access review & Fixed & \$720\\
+Weekly checks & 12 at \$120 & \$1,440\\
+Allowance for corrections & 8 hours at \$45 & \$360\\
+\midrule
+Total & & \$4,800\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At the original rate, three monthly payments would bring in \$1,500. The seller would have to recover \$3,300 elsewhere. There is a respectable argument for accepting a loss if a second customer is already waiting for the same series. There is a much weaker argument if every new customer wants a different definition of retail sales.
+
+The chain counters at \$6,000 for the trial. It wants half on acceptance of a historical test extract and the rest in three instalments of \$1,000. The expected contribution before general overhead is \$1,200. That leaves little room for a broken export after a till upgrade. An extra twenty hours of analyst time at \$75 would turn the contribution negative.
+
+\section{The buyer's ceiling}
+
+The distributor estimates the cost of an unnecessary delivery at \$90. It expects to avoid eight such deliveries a week. Over twelve weeks that means a gross saving of \$8,640. Integrating the feed will cost \$1,200. The buyer also expects an extra \$60 a week in emergency deliveries when a forecast goes wrong. After those costs the most it can pay and still break even, on these assumptions, is \$6,720.
+
+For a moment there is a comfortable-looking agreement. But the number eight is a forecast made by the planner who wants the project approved. At six avoided deliveries a week, the gross saving falls to \$6,480. Subtract \$1,200 and \$720 and the ceiling is \$4,560. Even a seller willing to work at cost would be too expensive.
+
+The buyer could ask for a discount. A better first move would be to find out what the vans did last month.
+
+\deal{The decision rule}
+At \$6,000, the project needs to avoid a little over seven deliveries per week: \((6{,}000+1{,}200+720)/(12\times90)=7.33\). That is a testable claim. The parties agree to record the route originally planned, the revision after the report arrived, the actual route and any later emergency call. The measure of success is net cost at an acceptable service level. A cancelled trip that causes an expensive stockout is a failure.
+
+\section{A pilot that can disappoint its sponsor}
+
+The planner proposes comparing this quarter with last quarter. The chain's manager points out that the local university was on holiday for much of the earlier period. The buyer proposes six trial shops and six comparison shops, paired by historical volume. The analyst asks whether the same van serves both members of a pair. If it does, changing the route for a trial shop can alter the cost assigned to its comparison partner.
+
+They settle on routes as the unit of assignment. Before starting they write down how holidays, new shops and missing reports will be handled. They also agree to report the number of routes, weeks and exceptional events alongside the savings. With few independent routes, a single closure could dominate the result. The pilot may justify a larger test without supporting a confident claim about the whole business.
+
+The hardest term is one the seller insists upon: the distributor must pay for conforming deliveries even if the experiment produces no savings. The bakery can warrant that the daily counts follow the agreed definitions. It cannot control fuel prices, a planner's judgment or the quality of the buyer's existing forecasts. A buyer that wants to transfer some of this risk could offer a guaranteed minimum plus a share of independently measured savings. That requires the seller to be able to check the measurement.
+
+\section{The correction that changes the deal}
+
+On the fourth Thursday the buyer's analyst finds a shop with a negative count. An overnight return was attributed to the day of refund, while the buyer expected it to be applied to the original sale date. Both calculations can be correct. A forecast of till activity needs one; a count of loaves finally kept by customers may need the other.
+
+The parties now need two clocks. One records when the underlying event occurred. The other records when a particular version of the dataset became available. A corrected file with a new checksum is useful, but a buyer testing an old forecast must be able to reconstruct the file it actually had on the morning of the decision. Otherwise the forecast acquires knowledge from the future.
+
+For the rest of the pilot the seller delivers a revision number, timestamp, reason for amendment and list of affected shop-days. The buyer acknowledges corrections. A record of the original version stays in a restricted audit archive for the agreed period. The buyer's contractor receives corrections too. The point of the archive is narrow: resolve questions about the pilot. It has its own deletion date.
+
+\section{The clause worth more than the file}
+
+The words ``related products'' return at renewal. The distributor has discovered a second customer: a manufacturer interested in comparing waste rates across retailers. It wants the right to sell a benchmark derived from the reports. The bakery asks who else is in the benchmark. In a thin market the ranking might disclose exactly how the chain performs, even if its name disappears.
+
+The parties divide the proposal into internal route planning, a possible external benchmark and a possible forecasting model for other distributors. They agree on the first. They reserve the other two for later negotiation. If no deal is reached, the buyer can continue the approved activity until expiry. It cannot treat silence as a grant of additional rights.
+
+Notice how far the negotiation has travelled from a price per row. The seller did more work to deliver fewer fields. The buyer obtained a test that might persuade it to stop buying. The most consequential asset at renewal was a use neither party had priced at the beginning.

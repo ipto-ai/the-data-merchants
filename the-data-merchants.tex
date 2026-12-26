@@ -1,0 +1,71 @@
+\documentclass[11pt,openany,oneside]{book}
+\usepackage[paperwidth=6.75in,paperheight=9.5in,left=.86in,right=.86in,top=.93in,bottom=.94in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,graphicx,booktabs,amsmath,xcolor,fancyhdr,xurl}
+\usepackage[multiple]{footmisc}
+\definecolor{ink}{HTML}{102D34}
+\definecolor{jade}{HTML}{006C62}
+\definecolor{mint}{HTML}{A9F4CE}
+\definecolor{gold}{HTML}{F9CE7B}
+\usepackage[hyperfootnotes=false,colorlinks=true,linkcolor=jade,urlcolor=jade,citecolor=jade,pdftitle={The Data Merchants},pdfauthor={Dipankar Sarkar and IPTO contributors},bookmarksnumbered=true]{hyperref}
+\interfootnotelinepenalty=10000
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{2pt}
+\linespread{1.07}
+\raggedbottom
+\setcounter{tocdepth}{0}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{jade} THE DATA MERCHANTS}
+\fancyhead[R]{\small\sffamily IPTO}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\color{ink}\bfseries\sffamily\raggedright\huge}{\small\color{jade}CHAPTER \thechapter}{10pt}{}
+\titlespacing*{\chapter}{0pt}{8pt}{22pt}
+\titleformat{\section}{\color{jade}\Large\sffamily\bfseries\raggedright}{\thesection}{.6em}{}
+\newcommand{\deal}[1]{\par\medskip\noindent\textcolor{jade}{\rule{\linewidth}{0.7pt}}\par\noindent\textbf{\sffamily #1}\par\smallskip}
+\begin{document}
+\frontmatter
+\pagecolor{ink}\color{white}\thispagestyle{empty}
+{\sffamily\noindent\textcolor{mint}{\bfseries IPTO}\hfill FIRST EDITION\par}
+\vspace*{.83in}
+{\sffamily\bfseries\fontsize{49}{50}\selectfont\noindent The Data\\Merchants\par}
+\vspace{.3in}
+{\sffamily\Large\color{mint}\noindent Who buys information, who sets the terms,\\and who gets paid\par}
+\vfill
+\noindent\textcolor{gold}{\rule{.12\linewidth}{5pt}}\hfill\textcolor{mint}{\rule{.81\linewidth}{5pt}}\par
+\noindent\textcolor{mint}{\rule{.54\linewidth}{5pt}}\hfill\textcolor{gold}{\rule{.39\linewidth}{5pt}}\par
+\noindent\textcolor{gold}{\rule{.27\linewidth}{5pt}}\hfill\textcolor{mint}{\rule{.66\linewidth}{5pt}}\par
+\vspace{.5in}
+{\sffamily\large\noindent Dipankar Sarkar and IPTO contributors\par}
+\clearpage\nopagecolor\color{ink}
+\chapter*{A note to the reader}
+\noindent\textbf{The Data Merchants} \quad First edition, December 2026.
+
+The book follows the money, permissions and work behind a delivered dataset. Its examples range from longstanding financial information businesses to the experimental market for tasks used to train agents. It is intended for people deciding whether to buy, collect, contribute or license information.
+
+IPTO develops tools for data exchange and training. That gives the publisher an interest in this market. Product references are examples; they do not establish adoption, compliance or likely income. This edition was prepared with AI assistance. Named sources are linked in the notes. Dates on cited documents matter: a regulator's finding about a particular period or a company's announcement of a partnership describes that event. Neither establishes today's price or terms. Fictional transactions and calculations are marked as such.
+
+This is an educational publication. Seek qualified advice for the facts and jurisdictions of an actual transaction.
+
+\vfill
+\noindent Copyright \copyright\ 2026 Dipankar Sarkar and IPTO contributors.\\
+Original text and layout: \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0}. Third-party works remain subject to their respective rights.
+
+\smallskip\noindent\url{https://github.com/ipto-ai/the-data-merchants}
+\tableofcontents
+\mainmatter
+\input{chapters/opening}
+\input{chapters/markets}
+\input{chapters/players}
+\input{chapters/deal}
+\input{chapters/privacy}
+\input{chapters/health}
+\input{chapters/creative}
+\input{chapters/ai}
+\input{chapters/reckoning}
+\backmatter
+\input{chapters/worksheet}
+\end{document}

@@ -1,0 +1,15 @@
+name: Build the book
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: wtfjoke/setup-tectonic@v3
+      - run: tectonic the-data-merchants.tex
+      - uses: actions/upload-artifact@v4
+        with:
+          name: the-data-merchants
+          path: the-data-merchants.pdf
