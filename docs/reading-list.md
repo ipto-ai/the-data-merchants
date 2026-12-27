@@ -3,7 +3,7 @@
 Candidate for [Artificial Intelligence](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-subjects.md#artificial-intelligence), between *The Claude Code Book* and *The History of Artificial Intelligence* under the [ordering rules](https://github.com/EbookFoundation/free-programming-books/blob/main/docs/CONTRIBUTING.md). Internal draft for [#40](https://github.com/ipto-ai/the-data-merchants/issues/40).
 
 ```markdown
-* [The Data Merchants](https://github.com/ipto-ai/the-data-merchants/releases/download/v2.0.0/the-data-merchants.pdf) - Dipankar Sarkar and IPTO contributors (PDF) (CC BY)
+* [The Data Merchants](https://github.com/ipto-ai/the-data-merchants/releases/download/v2.0.0/the-data-merchants.pdf) - [Dipankar Sarkar](https://github.com/dipankar) and IPTO contributors (PDF) (CC BY)
 ```
 
 The direct link returned all 79 pages without login or email. SHA-256: `e35b84119092ca433f12a5535a8aef11bc6f626062acdfc6fc1bd49e108c9282`. [CC BY 4.0](../LICENSE) applies to original text and layout. No title or repository match in the subject list or the titles and descriptions of 216 open proposals.

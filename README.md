@@ -1,7 +1,7 @@
 # The Data Merchants
 
 **How AI labs buy training data and find out whether it improves a model**  
-Dipankar Sarkar and IPTO contributors · Second edition · December 2026
+[Dipankar Sarkar](https://github.com/dipankar) and IPTO contributors · Second edition · December 2026
 
 [Download the 79-page PDF](https://github.com/ipto-ai/the-data-merchants/releases/download/v2.0.0/the-data-merchants.pdf) · [Read on GitHub](the-data-merchants.pdf) · [First edition](https://github.com/ipto-ai/the-data-merchants/releases/tag/v1.0.0)
 
