@@ -5,6 +5,8 @@ Dipankar Sarkar and IPTO contributors · Second edition · December 2026
 
 [Download the 79-page PDF](https://github.com/ipto-ai/the-data-merchants/releases/download/v2.0.0/the-data-merchants.pdf) · [Read on GitHub](the-data-merchants.pdf) · [First edition](https://github.com/ipto-ai/the-data-merchants/releases/tag/v1.0.0)
 
+[Changelog](CHANGELOG.md) · [Release plan](RELEASES.md) · Related resources: [Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) · [Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme)
+
 <img src="cover.png" width="290" alt="The Data Merchants, second edition">
 
 An AI assistant pays a supplier twice. Should the lab buy demonstrations from accountants, commission a simulation, change how it scores decisions or fix the product?
