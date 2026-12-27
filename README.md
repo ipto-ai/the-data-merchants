@@ -7,6 +7,8 @@
 
 [Changelog](CHANGELOG.md) · [Release plan](RELEASES.md) · Related resources: [Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) · [Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme)
 
+[Shared IPTO roadmap](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md#one-delivery-across-11-projects) · [Calculate when a smaller delivery saves the buyer money](https://github.com/ipto-ai/the-data-merchants/issues/43)
+
 <img src="cover.png" width="290" alt="The Data Merchants, second edition">
 
 An AI assistant pays a supplier twice. Should the lab buy demonstrations from accountants, commission a simulation, change how it scores decisions or fix the product?
