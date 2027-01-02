@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this book, please cite the edition below.
+title: The Data Merchants
+authors:
+  - family-names: Sarkar
+    given-names: Dipankar
+  - name: IPTO contributors
+preferred-citation:
+  type: book
+  title: "The Data Merchants: How AI labs buy training data and find out whether it improves a model"
+  authors:
+    - family-names: Sarkar
+      given-names: Dipankar
+    - name: IPTO contributors
+  edition: Second edition
+  year: 2026
+  month: 12
+  publisher:
+    name: IPTO
+  url: "https://github.com/ipto-ai/the-data-merchants/releases/tag/v2.0.0"
+  license: CC-BY-4.0
