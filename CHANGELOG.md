@@ -5,6 +5,7 @@
 ## Unreleased
 
 - Documented anonymous PDF access, page references and a draft reading-list entry. The released PDF is unchanged.
+- Added `CITATION.cff` so GitHub can cite the second edition as a book.
 
 ## [v2.0.0](https://github.com/ipto-ai/the-data-merchants/releases/tag/v2.0.0) — 2026-12-26
 
